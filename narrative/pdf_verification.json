@@ -1,0 +1,20 @@
+{
+ "file": "miniUN_io_LLC_ImmunePlate.pdf",
+ "pages": 6,
+ "size_bytes": 1453985,
+ "page_size_in": [
+  8.5,
+  11.0
+ ],
+ "fonts": [
+  "Carlito-Bold",
+  "Carlito-Italic",
+  "Carlito-Regular"
+ ],
+ "min_font_pt_body": 11.08,
+ "min_font_pt_including_header_footer": 11.0,
+ "content_outside_1in_margins": [],
+ "header_on_every_page": true,
+ "last_page_fill_pct": 81.6,
+ "PASS": true
+}

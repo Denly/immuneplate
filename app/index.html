@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>ImmunePlate — diet, symptoms &amp; autoimmune outcomes, together</title>
+  <meta name="description" content="ImmunePlate: a privacy-first N-of-1 tracker linking diet and nutrition interventions to disease-specific symptoms, general symptoms and autoimmune biomarkers.">
+  <meta name="theme-color" content="#0f766e">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="ImmunePlate">
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to main content</a>
+  <div class="app">
+    <header class="topbar">
+      <div id="synthBanner" class="synthetic-banner" role="note" hidden>Synthetic Demo Data — fictional patient journey for demonstration only. Not medical advice.</div>
+      <div class="topbar-inner">
+        <a class="brand" href="#/today" aria-label="ImmunePlate home">
+          <img src="icons/icon.svg" alt="" width="34" height="34">
+          <span>ImmunePlate<small>Diet · Symptoms · Immune outcomes</small></span>
+        </a>
+        <div class="persona-select">
+          <label for="personaSel" class="sr-only">Active journal</label>
+          <select id="personaSel"></select>
+        </div>
+      </div>
+    </header>
+    <div class="shell">
+      <nav class="sidenav" aria-label="Primary" id="sidenav"></nav>
+      <main id="main" tabindex="-1"></main>
+    </div>
+    <nav class="tabbar" aria-label="Primary (mobile)" id="tabbar"></nav>
+  </div>
+  <div id="live" class="sr-only" aria-live="polite"></div>
+  <script type="module" src="js/app.js"></script>
+  <noscript>ImmunePlate requires JavaScript.</noscript>
+</body>
+</html>

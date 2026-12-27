@@ -1,0 +1,73 @@
+{
+ "file": "miniUN_io_LLC_ImmunePlate_demo.mp4",
+ "duration_s": 268.0,
+ "size_mb": 16.6,
+ "voice": "Ava (Premium)",
+ "scenes": [
+  {
+   "title": "Title \u2014 participant & app",
+   "start": 0.0,
+   "end": 18.2
+  },
+  {
+   "title": "Problem overview",
+   "start": 18.2,
+   "end": 39.8
+  },
+  {
+   "title": "Dashboard \u2014 intended user (synthetic Crohn\u2019s persona)",
+   "start": 39.8,
+   "end": 61.9
+  },
+  {
+   "title": "Diet & nutrition tracking",
+   "start": 61.9,
+   "end": 79.1
+  },
+  {
+   "title": "General symptoms (PROMIS-aligned)",
+   "start": 79.1,
+   "end": 91.8
+  },
+  {
+   "title": "Disease-specific symptoms (RAPID3 for RA)",
+   "start": 91.8,
+   "end": 115.0
+  },
+  {
+   "title": "Autoimmune outcomes & immune biomarkers",
+   "start": 115.0,
+   "end": 131.1
+  },
+  {
+   "title": "N-of-1 insights \u2014 lag-window engine",
+   "start": 131.1,
+   "end": 159.4
+  },
+  {
+   "title": "Null findings & reintroduction challenges",
+   "start": 159.4,
+   "end": 178.2
+  },
+  {
+   "title": "Clinician / researcher summary & FHIR export",
+   "start": 178.2,
+   "end": 201.6
+  },
+  {
+   "title": "Privacy, accessibility, cross-platform",
+   "start": 201.6,
+   "end": 218.9
+  },
+  {
+   "title": "Users, impact, feasibility, innovation",
+   "start": 218.9,
+   "end": 249.1
+  },
+  {
+   "title": "AI disclosure & close",
+   "start": 249.1,
+   "end": 267.1
+  }
+ ]
+}

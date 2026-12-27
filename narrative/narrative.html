@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>miniUN io, LLC — ImmunePlate — NOURISH Phase 1 Narrative</title>
+<style>
+  @font-face { font-family: "NarrativeSans"; src: local("Calibri"), url("fonts/Carlito-Regular.ttf"); font-weight: 400; font-style: normal; }
+  @font-face { font-family: "NarrativeSans"; src: local("Calibri Bold"), local("Calibri-Bold"), url("fonts/Carlito-Bold.ttf"); font-weight: 700; font-style: normal; }
+  @font-face { font-family: "NarrativeSans"; src: local("Calibri Italic"), local("Calibri-Italic"), url("fonts/Carlito-Italic.ttf"); font-weight: 400; font-style: italic; }
+  @font-face { font-family: "NarrativeSans"; src: local("Calibri Bold Italic"), local("Calibri-BoldItalic"), url("fonts/Carlito-BoldItalic.ttf"); font-weight: 700; font-style: italic; }
+  @page { size: Letter; }
+  html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  body { font-family: "NarrativeSans", Calibri, Carlito, sans-serif; font-size: 11.1pt; line-height: 1.17; color: #111; margin: 0; text-align: left; }
+  p { margin: 0 0 4.5pt; }
+  h1 { font-size: 15pt; margin: 0 0 2pt; color: #0b5650; line-height: 1.1; }
+  h2 { font-size: 12.5pt; margin: 7pt 0 3pt; color: #0b5650; border-bottom: 0.75pt solid #9cc9c3; padding-bottom: 1pt; break-after: avoid; }
+  h3 { font-size: 11.1pt; margin: 4pt 0 1.5pt; color: #0b5650; break-after: avoid; }
+  .meta { font-size: 11.1pt; margin: 0 0 4pt; color: #222; }
+  ul { margin: 0 0 4.5pt 0; padding-left: 14pt; }
+  li { margin: 0 0 1.5pt; }
+  table { border-collapse: collapse; width: 100%; font-size: 11.1pt; line-height: 1.12; margin: 2pt 0 4pt; }
+  tr { break-inside: avoid; } thead { display: table-header-group; }
+  th, td { border: 0.5pt solid #b8c4c2; padding: 1.6pt 3.5pt; vertical-align: top; text-align: left; }
+  th { background: #e6f2f0; font-weight: 700; }
+  .cap { font-size: 11.1pt; font-style: italic; margin: 1pt 0 5pt; color: #222; }
+  figure { margin: 3pt 0 0; break-inside: avoid; }
+  .strip { display: flex; gap: 4pt; justify-content: space-between; }
+  .strip img { height: 2.25in; width: auto; border: 0.5pt solid #ccc; border-radius: 3pt; }
+  .row2 { display: flex; gap: 5pt; align-items: flex-start; }
+  .row2 img { border: 0.5pt solid #ccc; border-radius: 3pt; }
+  .box { border: 0.75pt solid #9cc9c3; background: #f3faf9; padding: 3pt 6pt; margin: 3pt 0 5pt; break-inside: avoid; }
+  .refs { font-size: 11.1pt; line-height: 1.12; padding-left: 16pt; margin: 0; }
+  .refs li { margin-bottom: 0.5pt; }
+  b, strong { font-weight: 700; }
+  .nowrap { white-space: nowrap; }
+</style>
+</head>
+<body>
+
+<h1>ImmunePlate: privacy-first, N-of-1 tracking of diet, symptoms and immune outcomes across autoimmune diseases</h1>
+<p class="meta"><b>Participant:</b> miniUN io, LLC (Delaware LLC; principal place of business South El Monte, CA) · <b>Point of contact:</b> Daniel Shih · <b>Stage:</b> working Phase 1 prototype (installable web app, iOS/Android/desktop browsers) · <b>Live demo:</b> denly.github.io/immuneplate (all data shown are synthetic)</p>
+
+<h2>1. Understanding of the Problem, Scientific Rationale, and Scope of the Solution</h2>
+<p><b>The gap.</b> Autoimmune diseases affect more than 8% of the U.S. population and their prevalence is rising faster than genetics alone can explain, with diet among the implicated environmental exposures [1,2]. Patients already act on this: in a survey of 400 consecutive IBD clinic patients, 57% believed food could trigger a flare, 60% reported foods that worsened symptoms, 66% deprived themselves of favourite foods to prevent relapse, and nearly half had never received formal dietary advice [3]. Yet the evidence is heterogeneous at the population level and personal at the individual level. In the DINE-CD randomized trial (n=194), symptomatic remission at week 6 was similar on the Specific Carbohydrate and Mediterranean diets (46.5% vs 43.5%) [4]; in a series of N-of-1 diet trials in pediatric IBD, the two diets performed similarly on average, but some individuals improved while others did not, and 44% of participants withdrew [5]. People therefore need a way to test <i>their own</i> diet–symptom relationships rigorously, with low burden, using measures their clinicians and researchers recognize. Today, food diaries, symptom trackers and lab portals sit in separate apps, rarely use validated instruments, and offer at best naive same-day correlations that confound diet with time trends and with other foods eaten.</p>
+<p><b>What ImmunePlate does.</b> ImmunePlate links four data streams in one roughly 60-second daily workflow and analyzes them for the individual (Figure 1): <b>(i) dietary interventions</b>: structured logging against a chosen protocol (Mediterranean-style, Autoimmune Protocol elimination with one-food-at-a-time reintroduction, strict gluten-free, general anti-inflammatory, or custom elimination). Each food carries diet-relevant tags (e.g., gluten, dairy, nightshades, ultra-processed, added sugar, oily fish), so the app computes protocol adherence, flags user-chosen suspected triggers, and estimates fibre, added sugar, omega-3 servings and plant diversity; <b>(ii) disease-specific symptoms</b> via validated or published instruments; <b>(iii) general symptoms</b> in PROMIS-aligned domains, plus sleep, flares, stress and notes; and <b>(iv) autoimmune outcomes and immune measures</b>: LOINC-coded biomarkers and medication or biologic adherence. A personal analytics engine then tests which foods or factors precede symptom changes over 24-hour, 72-hour or 7-day lag windows, compares diet phases, and reads out reintroduction challenges. Table 1 lists the measures and why each was chosen.</p>
+<table>
+<thead><tr><th style="width:19%">Domain</th><th style="width:36%">Measure in prototype</th><th>Rationale and supporting evidence</th></tr></thead>
+<tr><td>Rheumatoid arthritis</td><td>RAPID3 (function, pain, patient global; 0–30)</td><td>Patient-only index with severity categories compared against DAS28 and CDAI categories; no joint count needed, so suitable for home use [6].</td></tr>
+<tr><td>Crohn’s disease</td><td>PRO-2 (2×stool frequency + 5×abdominal pain, 7-day mean) + Bristol Stool Form Scale</td><td>Derived from CDAI diary items; PRO-2 values of 8/14/34 correspond to CDAI 150/220/450 [7]. Bristol form tracks transit [8].</td></tr>
+<tr><td>Ulcerative colitis</td><td>Mayo stool-frequency + rectal-bleeding subscores (0–6)</td><td>Patient-reported components of the Mayo score used in UC trials [9].</td></tr>
+<tr><td>Lupus (SLE)</td><td>SLAQ-informed symptom checklist + patient global</td><td>Mirrors domains of the validated Systemic Lupus Activity Questionnaire [10] (not the scored SLAQ; licensing planned).</td></tr>
+<tr><td>Psoriasis/PsA; celiac</td><td>Itch NRS + self-assessed BSA (palm ≈ 1%); GI checklist + suspected gluten exposure</td><td>Low-burden self-monitoring aligned with dietary guidance for psoriasis/PsA [11] and the gluten-free standard of care in celiac disease [12].</td></tr>
+<tr><td>General symptoms</td><td>Fatigue, pain interference, sleep disturbance, cognition (brain fog), anxiety/stress, GI (0–10)</td><td>PROMIS adult-profile domains [13]; cross-disease symptoms that patients report as burdensome. PROMIS short forms planned for Phase 2.</td></tr>
+<tr><td>Immune and inflammatory biomarkers</td><td>CRP, ESR, fecal calprotectin, anti-dsDNA, C3, C4, ANA titer, tTG-IgA, 25-OH vitamin D, ferritin, hemoglobin</td><td>Calprotectin and CRP track endoscopic IBD activity [14]; anti-dsDNA, C3 and C4 are SLE classification domains [15]; tTG-IgA monitors celiac disease [12]; vitamin D supplementation reduced incident autoimmune disease by 22% in VITAL [16].</td></tr>
+<tr><td>Treatment context</td><td>Medication/biologic adherence; missed doses</td><td>Modelled as a competing exposure so that diet effects are not confused with treatment gaps.</td></tr>
+</table>
+<p class="cap" style="margin-top:0">Table 1. Autoimmune outcomes, immune measures and symptom instruments tracked, with rationale. Scoring was implemented from the cited sources; item wording is paraphrased pending licensing.</p>
+<p><b>Scientific rationale for the analytics.</b> Effects of food on symptoms need not be immediate, so ImmunePlate does not assume same-day effects. For each candidate exposure it estimates the change in a symptom over the following 1, 3 or 7 days relative to the person’s own ±7-day baseline. The estimate is adjusted for all other foods eaten and for diet phase (Frisch–Waugh–Lovell residualization), tested by permutation, and controlled for multiple testing with the Benjamini–Hochberg false-discovery rate [17]. Results are framed as personal hypotheses, to be confirmed with the structured elimination/reintroduction or crossover designs that N-of-1 research recommends [5,18].</p>
+
+<figure>
+<div class="strip">
+<img src="figures/m1_today.png" alt="Today dashboard">
+<img src="figures/m2_meal.png" alt="Meal logging with plan compliance">
+<img src="figures/m3_rapid3.png" alt="RAPID3 form with live score">
+<img src="figures/m4_labs.png" alt="Biomarker trends">
+</div>
+<p class="cap">Figure 1. Working prototype on a phone (synthetic personas). Left to right: daily dashboard (adherence, PRO-2, calprotectin, check-in status); meal logging with live plan compliance and trigger watch-list; RAPID3 with live scoring; LOINC-coded biomarker trends (anti-dsDNA, C3).</p>
+</figure>
+
+<h2>2. Engagement</h2>
+<p><b>Team and roles.</b> miniUN io, LLC is an early-stage U.S. software company. Daniel Shih (U.S. citizen; software and AI-systems engineer formerly at Amazon, Capital One and Stellar Cyber) is the sole developer and product lead: he defined the product concept, scope, requirements and integrity constraints (privacy-first, validated measures, no fabricated data), directed the AI-assisted engineering described in Section 6, and is responsible for reviewing and testing all code and text. The team does not yet include clinicians, dietitians or patient partners; recruiting them is the first Phase 2 milestone.</p>
+<p><b>What Phase 1 engagement was, stated honestly.</b> We have <u>not</u> conducted patient interviews, focus groups, advisory boards or user testing, and we make no such claim. Phase 1 design was instead grounded in published patient voice, validated instruments and lessons from prior N-of-1 diet trials, each translated into a concrete design decision:</p>
+<ul>
+<li><b>Patients over-restrict out of fear of triggers</b> (66% avoided favourite foods [3]). ImmunePlate therefore reports <i>no-signal</i> results for suspected triggers as prominently as positive ones (e.g., “no reliable signal for nightshades”) and prompts review with a dietitian before continuing a restriction.</li>
+<li><b>Burden causes dropout</b> (44% withdrew in N-of-1 diet trials [5]). Tap-to-log foods replace free-text diaries; check-ins take about a minute; there is no calorie or weight tracking.</li>
+<li><b>Shared decision-making is a demonstrated benefit</b> of app-supported N-of-1 trials, and 88% of intervention users said the app could help people like them [18]. ImmunePlate produces a one-page clinician summary and a FHIR export.</li>
+<li><b>“Outcomes that matter to patients”</b> were emphasized at NIH’s 2024 diet and mucosal immunity workshop. Fatigue, brain fog, pain interference and sleep sit alongside disease indices.</li>
+<li><b>Accessibility and trust:</b> non-judgmental language (“logging it honestly is what makes your insights accurate”), large-text and high-contrast modes, offline use, and no account or third-party tracking.</li>
+</ul>
+<p><b>Phase 2 co-design plan (to be funded from Phase 1 prize funds if awarded).</b> <b>(1) Patient Partner Panel:</b> 12–15 compensated adults living with RA, IBD, SLE, psoriasis/PsA, celiac or Hashimoto’s disease, plus 2–3 caregivers, recruited through outreach to national advocacy organizations and condition-specific online communities. These organizations are recruitment targets; we do not claim partnerships. <b>(2) Advisors:</b> a registered dietitian, a rheumatologist, a gastroenterologist and a biostatistician with N-of-1 expertise, under written advisory agreements. <b>(3) Methods:</b> semi-structured interviews (Jan–Mar 2027), two rounds of think-aloud usability testing with the System Usability Scale, and an 8-week beta with 30–50 users (Apr–Oct 2027), under independent IRB review or exemption determination before any human-subjects activity. <b>(4) Decision rights:</b> the panel prioritizes the backlog each sprint, and its input will be documented in the Phase 2 narrative.</p>
+
+<h2>3. Potential Impact</h2>
+<p><b>For people living with or at risk of autoimmune disease</b>, ImmunePlate turns vague suspicion (“I think dairy makes it worse”) into a testable, personal answer. In the synthetic Crohn’s persona, the engine identifies dairy as a strong signal for GI discomfort (adjusted +1.15 points over 72 h, peaking 24–48 h after exposure; Figure 2). It also shows whether a whole diet pattern coincides with improved PRO-2 scores and calprotectin, and whether eliminated foods can safely return. This supports self-management, reduces unnecessary restriction, and gives patients evidence to bring to visits. <b>For clinicians</b>, it provides a structured one-page summary between visits (instrument scores by phase, labs, adherence, medication gaps, hypotheses with uncertainty) and FHIR R4 data. <b>For researchers</b>, every user generates standardized, coded N-of-1 time series that, with explicit consent, could support series-of-N-of-1 meta-analysis [5] and decentralized diet studies, a natural fit for the NIH theme of personalized, data-driven nutrition.</p>
+<p><b>Testing to date.</b> No end-user beta testing has been done yet (it is planned for Phase 2, above). We did complete rigorous technical verification, all reproducible from the repository: <b>23/23 automated checks pass</b>. These include: instrument scoring against published rules; recovery of planted effects in three synthetic 90-day journeys (dairy→GI, alcohol→joint pain, short sleep→fatigue) with <b>zero false-positive</b> strong signals and planted nulls (nightshades, eggs) correctly reported as no signal; end-to-end logging and persistence; FHIR bundle validation; <b>zero axe-core WCAG 2.1 A/AA violations</b> on all 18 screens; and offline operation. This verification changed the prototype: our first, naive same-day comparison flagged foods eaten mainly during the pre-diet baseline (e.g., ultra-processed food, coffee) as spurious triggers because they were confounded with higher baseline inflammation. That finding led us to add trend-removal and adjustment for co-occurring foods and diet phase.</p>
+<p><b>Implementation and sustained use.</b> The app runs today in any modern browser and installs to a phone’s home screen. Sustained use is designed in: value appears early (adherence feedback from day 1, first hypotheses after about 2–3 weeks), logging is fast, reminders follow the user’s own schedule, and each hypothesis ends in a concrete next step (a structured challenge) rather than a dead-end chart. Phase 2 success metrics: ≥60% of beta users still logging at 8 weeks, mean SUS ≥70, and ≥80% day-level completeness among retained users.</p>
+
+<figure>
+<div class="row2">
+<img src="figures/d1_timeline.png" alt="Timeline" style="width:4.1in">
+<img src="figures/d2_lag_crop.png" alt="Lag profile" style="width:2.3in">
+</div>
+<p class="cap">Figure 2. Personal analytics for the synthetic Crohn’s persona. Left: GI discomfort over 90 days with diet phases, dairy days (orange), flares and daily adherence. Right: adjusted lag profile; the effect of dairy peaks 1–2 days after exposure (solid bars: p&lt;0.05).</p>
+</figure>
+
+<h2>4. Feasibility</h2>
+<p><b>Current stage.</b> A functional, offline-capable progressive web app with six disease modules, five diet protocols, 11 LOINC-coded biomarkers, the lag-window engine, phase and reintroduction analysis, a printable clinician report, and CSV and HL7 FHIR R4 export (Bundle with Patient, Questionnaire, QuestionnaireResponse, Observation and MedicationStatement). LOINC codes were verified against the NLM LOINC service, units are UCUM, and synthetic records carry the HL7 “HTEST” test-data label. It is built with standard HTML/CSS/JavaScript modules and has no build step or third-party runtime dependencies, which keeps maintenance and security review simple.</p>
+<p><b>Path to iOS and Android (Phase 2).</b> The same codebase will be packaged as native iOS and Android apps with Capacitor, adding Apple HealthKit and Android Health Connect for sleep, activity and heart-rate data, native notifications, and Keychain/Keystore-protected encryption keys. Lab results will move from manual entry to SMART on FHIR import from patient portals.</p>
+<p><b>Privacy and data security.</b> The prototype is local-first: data live only on the device, with no account, analytics or third-party scripts, and the user controls every export and can delete everything in one tap. Phase 2 adds encryption at rest (Web Crypto AES-GCM, native secure storage) and optional, consented, end-to-end-encrypted sync. Any research or clinical data flow will use HIPAA-aligned infrastructure under a business associate agreement, data minimization, audit logging and IRB-approved consent.</p>
+<p><b>Accessibility and usability.</b> The app is designed to WCAG 2.1 AA: semantic landmarks, labelled controls, keyboard operation, 44-px touch targets, a colour-blind-safe palette, and a text summary plus data table for every chart; automated axe-core checks pass. Phase 2 adds manual VoiceOver/TalkBack audits, plain-language review, and Spanish localization.</p>
+<p><b>Adaptability and scalability.</b> Diseases, instruments, foods and protocols are configuration rather than code, so adding a condition (e.g., Hashimoto’s, MS, type 1 diabetes) is a contained task. On-device analytics cost nothing per user (about 15 ms per symptom and about 0.2 s for a full scan of 90 days on a laptop), and static hosting costs are negligible.</p>
+<p><b>Validation and sustainability roadmap.</b> <b>Phase 2 (2027):</b> co-design, native apps, licensed instrument wording and PROMIS short forms, beta testing, and a simulation study of the engine’s operating characteristics (power and false-discovery rate by number of exposures and lag). <b>Phase 3 (2028):</b> a prospective pilot comparing app-generated hypotheses with blinded reintroduction challenges, and integration of the clinician summary into care workflows. <b>Sustainability:</b> free for patients; revenue from research-grade study deployments for academic and industry sponsors and from optional clinic dashboards; the core scoring and analytics methods documented openly for reproducibility.</p>
+
+<h2>5. Innovation</h2>
+<ul>
+<li><b>Lag-window, confounder-adjusted, FDR-controlled personal inference on the phone.</b> Consumer trackers typically show raw same-day correlations. ImmunePlate estimates delayed effects (24 h/72 h/7 d) relative to the person’s own baseline, adjusts for co-occurring foods, diet phase, sleep, stress and missed doses, and controls false discoveries. Its methods are validated on synthetic journeys with known ground truth.</li>
+<li><b>A closed hypothesis-to-test loop.</b> Signals lead directly to a structured elimination/reintroduction challenge that the app schedules and reads out, bringing N-of-1 trial logic [5,18] into everyday self-management.</li>
+<li><b>Evidence against over-restriction.</b> Reporting <i>no signal</i> for suspected triggers addresses a documented harm of diet self-experimentation [3].</li>
+<li><b>One core across many autoimmune diseases.</b> Shared diet, general-symptom and biomarker layers plus pluggable disease modules give broad applicability, including for people at risk who track general symptoms only.</li>
+<li><b>Standards-native research data from day one.</b> FHIR R4, LOINC and UCUM let patient-generated diet and symptom data flow into EHRs, registries and studies without bespoke mapping, informing future research, clinical practice and patient-centred care.</li>
+</ul>
+
+<h2>6. AI Tool Usage Disclosure (NIH Participation Rule 14)</h2>
+<div class="box"><p style="margin:0">AI tools were used in developing this submission. <b>Anthropic Claude (Claude Opus model, via Claude Code)</b> was used to: (a) generate and refactor prototype source code (UI, analytics, FHIR export, tests); (b) assist literature search and synthesis; and (c) draft and edit this narrative and the video script. A macOS text-to-speech voice was used for the draft video narration. Every citation was checked against Crossref and the PubMed abstract, every statistic against its source, and every LOINC code against the NLM LOINC service, using AI-run automated lookups. <b>Human contributions (Daniel Shih):</b> product concept, scope, requirements and integrity rules; direction of all AI work; final review and acceptance of all code, analyses, citations and text; and responsibility for the submission. No AI-generated patient data were presented as real. All personas are synthetic and labelled as such, and no claims of user testing or partnerships are made.</p></div>
+
+<h2>References</h2>
+<ol class="refs">
+<li>Miller FW. The increasing prevalence of autoimmunity and autoimmune diseases: an urgent call to action. <i>Curr Opin Immunol</i>. 2023;80:102266. doi:10.1016/j.coi.2022.102266</li>
+<li>National Academies of Sciences, Engineering, and Medicine. <i>Enhancing NIH Research on Autoimmune Disease</i>. National Academies Press; 2022. doi:10.17226/26554</li>
+<li>Limdi JK, Aggarwal D, McLaughlin JT. Dietary practices and beliefs in patients with inflammatory bowel disease. <i>Inflamm Bowel Dis</i>. 2016;22(1):164-170. doi:10.1097/MIB.0000000000000585</li>
+<li>Lewis JD, Sandler RS, Brotherton C, et al. A randomized trial comparing the Specific Carbohydrate Diet to a Mediterranean diet in adults with Crohn’s disease. <i>Gastroenterology</i>. 2021;161(3):837-852.e9. doi:10.1053/j.gastro.2021.05.047</li>
+<li>Kaplan HC, Opipari-Arrigan L, Yang J, et al. Personalized research on diet in ulcerative colitis and Crohn’s disease: a series of N-of-1 diet trials. <i>Am J Gastroenterol</i>. 2022;117(6):902-917. doi:10.14309/ajg.0000000000001800</li>
+<li>Pincus T, Swearingen CJ, Bergman M, Yazici Y. RAPID3, a rheumatoid arthritis index without formal joint counts for routine care. <i>J Rheumatol</i>. 2008;35(11):2136-2147. doi:10.3899/jrheum.080182</li>
+<li>Khanna R, Zou G, D’Haens G, et al. A retrospective analysis: the development of patient reported outcome measures for the assessment of Crohn’s disease activity. <i>Aliment Pharmacol Ther</i>. 2015;41(1):77-86. doi:10.1111/apt.13001</li>
+<li>Lewis SJ, Heaton KW. Stool form scale as a useful guide to intestinal transit time. <i>Scand J Gastroenterol</i>. 1997;32(9):920-924. doi:10.3109/00365529709011203</li>
+<li>Schroeder KW, Tremaine WJ, Ilstrup DM. Coated oral 5-aminosalicylic acid therapy for mildly to moderately active ulcerative colitis. <i>N Engl J Med</i>. 1987;317(26):1625-1629. doi:10.1056/NEJM198712243172603</li>
+<li>Karlson EW, Daltroy LH, Rivest C, et al. Validation of a Systemic Lupus Activity Questionnaire (SLAQ) for population studies. <i>Lupus</i>. 2003;12(4):280-286. doi:10.1191/0961203303lu332oa</li>
+<li>Ford AR, Siegel M, Bagel J, et al. Dietary recommendations for adults with psoriasis or psoriatic arthritis from the Medical Board of the National Psoriasis Foundation. <i>JAMA Dermatol</i>. 2018;154(8):934-950. doi:10.1001/jamadermatol.2018.1412</li>
+<li>Rubio-Tapia A, Hill ID, Semrad C, et al. American College of Gastroenterology guidelines update: diagnosis and management of celiac disease. <i>Am J Gastroenterol</i>. 2023;118(1):59-76. doi:10.14309/ajg.0000000000002075</li>
+<li>Cella D, Riley W, Stone A, et al. The Patient-Reported Outcomes Measurement Information System (PROMIS) developed and tested its first wave of adult self-reported health outcome item banks: 2005–2008. <i>J Clin Epidemiol</i>. 2010;63(11):1179-1194. doi:10.1016/j.jclinepi.2010.04.011</li>
+<li>Mosli MH, Zou G, Garg SK, et al. C-reactive protein, fecal calprotectin, and stool lactoferrin for detection of endoscopic activity in symptomatic IBD patients: a systematic review and meta-analysis. <i>Am J Gastroenterol</i>. 2015;110(6):802-819. doi:10.1038/ajg.2015.120</li>
+<li>Aringer M, Costenbader K, Daikh D, et al. 2019 EULAR/ACR classification criteria for systemic lupus erythematosus. <i>Arthritis Rheumatol</i>. 2019;71(9):1400-1412. doi:10.1002/art.40930</li>
+<li>Hahn J, Cook NR, Alexander EK, et al. Vitamin D and marine omega 3 fatty acid supplementation and incident autoimmune disease: VITAL randomized controlled trial. <i>BMJ</i>. 2022;376:e066452. doi:10.1136/bmj-2021-066452</li>
+<li>Benjamini Y, Hochberg Y. Controlling the false discovery rate: a practical and powerful approach to multiple testing. <i>J R Stat Soc B</i>. 1995;57(1):289-300. doi:10.1111/j.2517-6161.1995.tb02031.x</li>
+<li>Kravitz RL, Schmid CH, Marois M, et al. Effect of mobile device–supported single-patient multi-crossover trials on treatment of chronic musculoskeletal pain: a randomized clinical trial. <i>JAMA Intern Med</i>. 2018;178(10):1368-1377. doi:10.1001/jamainternmed.2018.3981</li>
+</ol>
+</body>
+</html>

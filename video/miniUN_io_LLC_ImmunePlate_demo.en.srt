@@ -1,0 +1,215 @@
+1
+00:00:00,150 --> 00:00:00,346
+Hi.
+
+2
+00:00:00,346 --> 00:00:08,719
+This is ImmunePlate, a working Phase 1 prototype from miniUN io, LLC, for the NIH NOURISH Autoimmunity Digital Health Challenge.
+
+3
+00:00:08,719 --> 00:00:17,615
+ImmunePlate helps people living with, or at risk of, autoimmune disease see how their own diet affects their symptoms and immune health.
+
+4
+00:00:18,317 --> 00:00:22,054
+Autoimmune diseases affect more than eight percent of Americans.
+
+5
+00:00:22,054 --> 00:00:31,224
+Many patients believe food triggers their flares and restrict their diets without guidance, yet diet trials show that responses differ from person to person.
+
+6
+00:00:31,224 --> 00:00:34,728
+Food diaries, symptom apps and lab portals are disconnected.
+
+7
+00:00:34,728 --> 00:00:39,225
+ImmunePlate brings them together, and analyzes them for one person at a time.
+
+8
+00:00:39,935 --> 00:00:43,783
+Everything you'll see uses clearly labelled synthetic patients.
+
+9
+00:00:43,783 --> 00:00:49,587
+This is Maya, a fictional woman with Crohn's disease who is testing a Mediterranean-style diet.
+
+10
+00:00:49,587 --> 00:00:55,818
+Her dashboard shows diet adherence, her Crohn's PRO-2 score, fecal calprotectin, and today's check-in.
+
+11
+00:00:55,818 --> 00:00:58,811
+ImmunePlate has already found a personal pattern:
+
+12
+00:00:58,811 --> 00:01:01,377
+on days after dairy, her GI symptoms rise.
+
+13
+00:01:02,086 --> 00:01:03,981
+Logging a meal takes seconds.
+
+14
+00:01:03,981 --> 00:01:06,332
+Maya taps salmon, quinoa and cheese.
+
+15
+00:01:06,332 --> 00:01:15,739
+ImmunePlate checks the meal against her plan, tags it for dairy, fibre and omega-3, and flags that dairy is on her suspected-trigger watch list.
+
+16
+00:01:15,739 --> 00:01:18,548
+Honest logging is encouraged, never judged.
+
+17
+00:01:19,251 --> 00:01:24,165
+The daily check-in covers general symptoms in PROMIS-aligned domains:
+
+18
+00:01:24,165 --> 00:01:31,288
+fatigue, pain interference, sleep, brain fog, GI discomfort and stress, plus sleep hours and flares.
+
+19
+00:01:31,997 --> 00:01:35,485
+Disease-specific tracking uses validated instruments.
+
+20
+00:01:35,485 --> 00:01:40,157
+James, a synthetic patient with rheumatoid arthritis, completes RAPID3.
+
+21
+00:01:40,157 --> 00:01:43,513
+The score updates live, with its severity category.
+
+22
+00:01:43,513 --> 00:01:54,436
+Other modules include the Crohn's PRO-2 with the Bristol stool scale, the Mayo patient-reported score for ulcerative colitis, and lupus, psoriasis and celiac modules.
+
+23
+00:01:55,142 --> 00:01:59,557
+Autoimmune outcomes and immune measures are tracked over time.
+
+24
+00:01:59,557 --> 00:02:07,247
+Sofia, a synthetic lupus patient, follows anti-double-stranded DNA, complement C3 and C4, CRP and vitamin D.
+
+25
+00:02:07,247 --> 00:02:10,594
+Every test is LOINC-coded for interoperability.
+
+26
+00:02:11,300 --> 00:02:12,149
+Now the core:
+
+27
+00:02:12,149 --> 00:02:13,912
+the N-of-1 insights engine.
+
+28
+00:02:13,912 --> 00:02:18,156
+For Maya, choose GI discomfort and a seventy-two-hour lag window.
+
+29
+00:02:18,156 --> 00:02:19,985
+Orange dots mark dairy days.
+
+30
+00:02:19,985 --> 00:02:24,490
+The lag profile shows the effect peaking one to two days after dairy.
+
+31
+00:02:24,490 --> 00:02:29,388
+Windows switch between twenty-four hours, seventy-two hours and seven days.
+
+32
+00:02:29,388 --> 00:02:38,856
+The trigger scan adjusts for other foods and diet phase, uses permutation tests, and controls the false discovery rate, so only dairy stands out.
+
+33
+00:02:39,566 --> 00:02:42,690
+Sofia believed nightshades caused her lupus flares.
+
+34
+00:02:42,690 --> 00:02:45,140
+Her data show no signal for nightshades.
+
+35
+00:02:45,140 --> 00:02:49,918
+Her strongest driver is actually short sleep, which predicts next-day fatigue.
+
+36
+00:02:49,918 --> 00:02:55,063
+Her structured reintroduction challenges read out eggs and nightshades as tolerated.
+
+37
+00:02:55,063 --> 00:02:57,696
+This helps prevent unnecessary restriction.
+
+38
+00:02:58,399 --> 00:03:03,985
+For clinicians and researchers, ImmunePlate generates a one-page summary:
+
+39
+00:03:03,985 --> 00:03:11,178
+scores by diet phase, biomarkers, adherence, medication gaps, and hypotheses with uncertainty.
+
+40
+00:03:11,178 --> 00:03:21,049
+One click exports HL7 FHIR R4, with Patient, QuestionnaireResponse, Observation and MedicationStatement resources, or a CSV file.
+
+41
+00:03:21,760 --> 00:03:23,670
+ImmunePlate is local-first.
+
+42
+00:03:23,670 --> 00:03:27,773
+Data stays on the device, with no account and no tracking.
+
+43
+00:03:27,773 --> 00:03:38,314
+It works offline, scales from phone to desktop, and passes automated WCAG 2.1 double-A accessibility checks, with large-text and high-contrast modes.
+
+44
+00:03:39,023 --> 00:03:47,613
+ImmunePlate is for people living with or at risk of autoimmune disease, their clinicians and dietitians, and researchers running diet studies.
+
+45
+00:03:47,613 --> 00:03:48,036
+Impact:
+
+46
+00:03:48,036 --> 00:03:52,271
+personal answers instead of guesswork, and standardized research data.
+
+47
+00:03:52,271 --> 00:03:52,997
+Feasibility:
+
+48
+00:03:52,997 --> 00:04:00,740
+it works and is tested today, and in Phase 2 becomes native iOS and Android apps, co-designed with a paid patient partner panel.
+
+49
+00:04:00,740 --> 00:04:01,405
+Innovation:
+
+50
+00:04:01,405 --> 00:04:08,544
+lag-aware, confounder-adjusted personal inference that closes the loop from hypothesis to a structured food challenge.
+
+51
+00:04:09,254 --> 00:04:11,496
+In line with the challenge rules:
+
+52
+00:04:11,496 --> 00:04:23,796
+AI tools, including Anthropic's Claude, assisted with coding, literature synthesis and drafting, under Daniel Shih's direction and review, and this narration uses a synthetic voice.
+
+53
+00:04:23,796 --> 00:04:25,903
+ImmunePlate, by miniUN io, LLC.
+
+54
+00:04:25,903 --> 00:04:26,583
+Thank you.

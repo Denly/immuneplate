@@ -1,0 +1,117 @@
+[
+ {
+  "check": "RAPID3 scoring (FN 10/30\u21923.3 + 5 + 4 = 12.3, High)",
+  "pass": true,
+  "detail": "{\"score\": 12.3, \"max\": 30, \"category\": \"High severity\", \"parts\": {\"fn\": 3.3, \"pain\": 5, \"global\": 4}}"
+ },
+ {
+  "check": "RAPID3 bounds 0 and 30",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "check": "Crohn PRO-2 daily = 2\u00d7stools + 5\u00d7pain",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "check": "PRO-2 thresholds 8/14/34 (Khanna 2015)",
+  "pass": true,
+  "detail": "['Remission range (<8)', 'Mild (8\u2013<14)', 'Mild (8\u2013<14)', 'Moderate (14\u2013<34)', 'Moderate (14\u2013<34)', 'Severe (\u226534)']"
+ },
+ {
+  "check": "UC PRO-2 remission rule (SF\u22641, RB=0)",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "check": "AIP meal compliance",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "check": "Maya: planted dairy\u2192GI recovered",
+  "pass": true,
+  "detail": "['dairy->disease', 'dairy->fatigue', 'dairy->pain', 'dairy->gi']"
+ },
+ {
+  "check": "James: planted alcohol\u2192pain recovered",
+  "pass": true,
+  "detail": "['alcohol->disease', 'alcohol->fatigue', 'alcohol->pain', 'alcohol->brainfog', 'alcohol->sleep']"
+ },
+ {
+  "check": "Sofia: planted short sleep\u2192fatigue recovered",
+  "pass": true,
+  "detail": "['short_sleep->fatigue', 'dairy->gi', 'short_sleep->brainfog']"
+ },
+ {
+  "check": "Sofia: planted dairy\u2192GI recovered",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "check": "No false-positive strong signals on non-planted exposures",
+  "pass": true,
+  "detail": "[]"
+ },
+ {
+  "check": "Sofia: nightshade/eggs (planted null) not flagged",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "check": "Sofia reintroduction: eggs & nightshades tolerated",
+  "pass": true,
+  "detail": "[['eggs', 'Tolerated'], ['nightshade', 'Tolerated'], ['dairy', 'Unclear \u2014 repeat challenge']]"
+ },
+ {
+  "check": "E2E: meal, check-in, RAPID3 and lab persisted across reload",
+  "pass": true,
+  "detail": "{'meals': 1, 'fatigue': 6, 'pro': 9, 'labs': 1, 'cond': 'ra'}"
+ },
+ {
+  "check": "FHIR bundle contains Patient/Questionnaire/QR/Observation/MedicationStatement",
+  "pass": true,
+  "detail": "{'Patient': 1, 'Questionnaire': 1, 'QuestionnaireResponse': 82, 'Observation': 282, 'MedicationStatement': 2}"
+ },
+ {
+  "check": "FHIR labs LOINC-coded with UCUM units",
+  "pass": true,
+  "detail": "20 lab observations"
+ },
+ {
+  "check": "FHIR synthetic records carry HTEST security label",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "check": "FHIR fullUrls unique",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "check": "FHIR bundle validates against fhir.resources R4B models",
+  "pass": true,
+  "detail": "368 resources"
+ },
+ {
+  "check": "CSV export has header and rows",
+  "pass": true,
+  "detail": "1475 rows"
+ },
+ {
+  "check": "axe-core: zero WCAG 2.1 A/AA violations on all 18 screens",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "check": "Offline: app shell loads with network disabled (service worker)",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "check": "No uncaught page errors",
+  "pass": true,
+  "detail": ""
+ }
+]

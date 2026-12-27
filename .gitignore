@@ -1,0 +1,10 @@
+# internal / planning material (not part of the public submission repo)
+CLAUDE_BRIEF.md
+claude_run.log
+official-docs/
+FINAL_SUMMARY.md
+# build artefacts
+video/build/
+narrative/*.tmp.pdf
+__pycache__/
+.DS_Store
